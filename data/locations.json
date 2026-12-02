@@ -574,5 +574,14 @@
     "lon": 6.0239,
     "verified_on": "2026-11-11",
     "source_url": "https://geo.api.gouv.fr/communes/25056"
+  },
+  "berck:62": {
+    "city": "Berck",
+    "department": "62",
+    "commune_code": "62108",
+    "lat": 50.4082,
+    "lon": 1.5926,
+    "verified_on": "2026-12-02",
+    "source_url": "https://geo.api.gouv.fr/communes/62108"
   }
 }

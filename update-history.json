@@ -1,6 +1,32 @@
 {
   "updates": [
     {
+      "at": "2026-12-02T02:11:55.627Z",
+      "changes": [
+        {
+          "id": "2027-02-21-berck-openfreedivingdeberck-12c72909",
+          "name": "Open Freediving de Berck",
+          "kind": "added",
+          "start": "2027-02-21",
+          "end": null
+        },
+        {
+          "id": "2027-03-21-saint-germain-en-laye-royale-du-dome",
+          "name": "Royale du Dôme",
+          "kind": "updated",
+          "start": "2027-03-21",
+          "end": null
+        },
+        {
+          "id": "2027-03-28-nice-competition-regional",
+          "name": "Compétition Régionale Sud",
+          "kind": "updated",
+          "start": "2027-03-28",
+          "end": null
+        }
+      ]
+    },
+    {
       "at": "2026-11-27T10:24:30.507Z",
       "changes": [
         {

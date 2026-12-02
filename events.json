@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "dataset_version": "2026-11-27T10:24:30.507Z",
-  "as_of": "2026-11-27",
+  "dataset_version": "2026-12-02T02:11:55.627Z",
+  "as_of": "2026-12-02",
   "disclaimer": "Outil indépendant de la FFESSM et d’AIDA France. Vérifiez dates, lieux et inscriptions auprès des organisateurs. Les coordonnées sont approximatives au niveau communal.",
   "events": [
     {
@@ -1809,6 +1809,53 @@
       "disciplines": []
     },
     {
+      "id": "2027-02-21-berck-openfreedivingdeberck-12c72909",
+      "source_key": "ffessm:4fd79a24af2412c72909",
+      "federation": "FFESSM",
+      "type": "open",
+      "level": "free",
+      "name": "Open Freediving de Berck",
+      "start": "2027-02-21",
+      "end": null,
+      "city": "Berck",
+      "department": "62",
+      "country": "FR",
+      "lat": 50.4082,
+      "lon": 1.5926,
+      "commune_code": "62108",
+      "locations": [
+        {
+          "city": "Berck",
+          "department": "62",
+          "commune_code": "62108",
+          "lat": 50.4082,
+          "lon": 1.5926,
+          "verified_on": "2026-12-02",
+          "source_url": "https://geo.api.gouv.fr/communes/62108"
+        }
+      ],
+      "venue": "PISCINE BERCK SUR MER CA2BM",
+      "organizer": "CODEP 62",
+      "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
+      "source_id": "ffessm-declarations",
+      "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
+      "verified_on": "2026-12-02",
+      "notes": "Lieu : PISCINE BERCK SUR MER CA2BM (bassin 25 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes.",
+      "disciplines": [
+        "STA",
+        "DYNB",
+        "DYN",
+        "DNF"
+      ],
+      "source_comment": "",
+      "date_status": "confirmed",
+      "date_inference": null,
+      "availability": "listed",
+      "source_fingerprint": "3220699338725f5006017dc95a98664f8b2f393678edd178dc76f552f612b7c3",
+      "review_notes": [],
+      "revision": 0
+    },
+    {
       "id": "2027-02-21-chateaubriant-competition-regional",
       "source_key": "ffessm:ec0ab968926ad4de132d",
       "federation": "FFESSM",
@@ -2666,7 +2713,7 @@
       "source_key": "ffessm:3ef0fb23605e269f759f",
       "federation": "FFESSM",
       "type": "championnat_regional",
-      "level": "free",
+      "level": "selective",
       "name": "Royale du Dôme",
       "start": "2027-03-21",
       "end": null,
@@ -2692,7 +2739,7 @@
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-02",
       "notes": "Lieu : Le Dôme (bassin 50 m, profondeur mini 1,5 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 8x50m, 4x50m, 2x50m.",
       "disciplines": [
         "STA",
@@ -2705,9 +2752,9 @@
       "date_status": "confirmed",
       "date_inference": null,
       "availability": "listed",
-      "source_fingerprint": "7b9f844ac071467ea95549555131eb81df31fec9236fd66ab0fb2009edd1ed17",
+      "source_fingerprint": "0fbbf2e058d5ab097c6dedd94a62675505b702869e5316fa044b17e6fbbb1ffd",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2027-03-26-noumea-championnat-regional",
@@ -2787,7 +2834,7 @@
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-02",
       "notes": "Lieu : Piscine Jean Bouin (bassin 50 m, profondeur mini 1,8 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 2x50m.",
       "disciplines": [
         "STA",
@@ -2800,10 +2847,9 @@
       "date_status": "confirmed",
       "date_inference": null,
       "availability": "listed",
-      "source_fingerprint": "3a49eb2176f6e0e0fdc1f3081267ec5a58ce28667ba63fc8cdd7307fcec87d82",
+      "source_fingerprint": "1752f43b0bbcd86719796e778c473448aa8b3424f71d34d80522345ef9e2c864",
       "review_notes": [],
-      "revision": 2,
-      "override_reason": "Année 0207 erronée dans la déclaration ; date 2027 déjà vérifiée dans le jeu de données de la saison 2026–2027."
+      "revision": 3
     },
     {
       "id": "2027-03-28-tours-championnat-regional",
