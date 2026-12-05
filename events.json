@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "dataset_version": "2026-12-02T02:11:55.627Z",
-  "as_of": "2026-12-02",
+  "dataset_version": "2026-12-05T07:37:30.578Z",
+  "as_of": "2026-12-05",
   "disclaimer": "Outil indépendant de la FFESSM et d’AIDA France. Vérifiez dates, lieux et inscriptions auprès des organisateurs. Les coordonnées sont approximatives au niveau communal.",
   "events": [
     {
@@ -3403,6 +3403,54 @@
       "source_fingerprint": "4df59ea91eb30d9f097b6f6ddafd39b3f9c61cdeeda87c67229d3fd4d895b545",
       "review_notes": [],
       "revision": 2
+    },
+    {
+      "id": "2027-06-06-saintjeandebraye-championnatdepartementdapneedulo-58c0c51f",
+      "source_key": "ffessm:1b31320f8e3958c0c51f",
+      "federation": "FFESSM",
+      "type": "championnat_departemental",
+      "level": "free",
+      "name": "Championnat département d'apnée du Loiret 3e édition",
+      "start": "2027-06-06",
+      "end": null,
+      "city": "Saint-Jean-de-Braye",
+      "department": "45",
+      "country": "FR",
+      "lat": 47.9121,
+      "lon": 1.9709,
+      "commune_code": "45284",
+      "locations": [
+        {
+          "city": "Saint-Jean-de-Braye",
+          "department": "45",
+          "commune_code": "45284",
+          "lat": 47.9121,
+          "lon": 1.9709,
+          "verified_on": "2026-11-11",
+          "source_url": "https://geo.api.gouv.fr/communes/45284"
+        }
+      ],
+      "venue": "L'Obraysie",
+      "organizer": "Arc En Eau (St Jean de Braye - 45)",
+      "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
+      "source_id": "ffessm-declarations",
+      "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
+      "verified_on": "2026-12-05",
+      "notes": "Lieu : L'Obraysie (bassin 25 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, sprint 4x25 m.",
+      "disciplines": [
+        "STA",
+        "DYNB",
+        "DYN",
+        "DNF",
+        "SPRINT"
+      ],
+      "source_comment": "Merci d'avance pour la diffusion",
+      "date_status": "confirmed",
+      "date_inference": null,
+      "availability": "listed",
+      "source_fingerprint": "878663630af6f95cb07346ab8ef802adc9c9f5aa267901524e11ff545d6058a6",
+      "review_notes": [],
+      "revision": 0
     },
     {
       "id": "championnat-france-2027",

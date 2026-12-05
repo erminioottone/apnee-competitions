@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "at": "2026-12-05T07:37:30.578Z",
+      "changes": [
+        {
+          "id": "2027-06-06-saintjeandebraye-championnatdepartementdapneedulo-58c0c51f",
+          "name": "Championnat département d'apnée du Loiret 3e édition",
+          "kind": "added",
+          "start": "2027-06-06",
+          "end": null
+        }
+      ]
+    },
+    {
       "at": "2026-12-02T02:11:55.627Z",
       "changes": [
         {
