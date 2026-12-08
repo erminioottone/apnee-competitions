@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:55:03.848Z",
+  "generated_at": "2026-12-08T18:12:45.054Z",
   "items": [
     {
       "event_id": "2027-01-13-joue-les-tours-defi-37-dnf",
@@ -31,6 +31,11 @@
       "source_id": "cr-idf",
       "message": "Source modifiée : vérifier les annonces non structurées puis acquitter son empreinte dans data/config.json.",
       "source_url": "https://ffessm-idf.fr/liste-des-commissions/apnee/"
+    },
+    {
+      "source_id": "cr-centre",
+      "message": "Échec de vérification : The operation was aborted due to timeout",
+      "source_url": "https://centreffessm.fr/actualites/apnee/apnee-calendrier-des-competitions-2026-2027/"
     },
     {
       "source_id": "cr-centre",
