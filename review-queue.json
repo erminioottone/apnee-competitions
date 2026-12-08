@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:58:45.239Z",
+  "generated_at": "2026-12-08T01:55:03.848Z",
   "items": [
     {
       "event_id": "2027-01-13-joue-les-tours-defi-37-dnf",
@@ -13,6 +13,13 @@
       "name": "Championnat Régional de Nouvelle-Calédonie",
       "source_id": "ffessm-declarations",
       "message": "Les dates du commentaire ne correspondent pas à la date de début déclarée.",
+      "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing"
+    },
+    {
+      "event_id": "2027-04-04-la-rochelle-competition-apnee-la",
+      "name": "Compétition apnée La Rochelle",
+      "source_id": "ffessm-declarations",
+      "message": "Événement absent du dernier calendrier source ; dernière information connue conservée.",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing"
     },
     {

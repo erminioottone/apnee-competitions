@@ -1,6 +1,95 @@
 {
   "updates": [
     {
+      "at": "2026-12-08T01:55:03.848Z",
+      "changes": [
+        {
+          "id": "2026-10-11-beauvais-2e-open-d-apnee-de-b",
+          "name": "2e Open d’Apnée de Beauvais",
+          "kind": "updated",
+          "start": "2026-10-11",
+          "end": null
+        },
+        {
+          "id": "2026-11-01-saint-bel-aura-apnea-contest",
+          "name": "AURA APNEA CONTEST",
+          "kind": "updated",
+          "start": "2026-11-01",
+          "end": null
+        },
+        {
+          "id": "2026-11-08-cherbourg-en-cotentin-open-d-apnee-de-cher",
+          "name": "Open d'Apnée de Cherbourg",
+          "kind": "updated",
+          "start": "2026-11-08",
+          "end": null
+        },
+        {
+          "id": "2026-11-08-saint-cyr-sur-loire-trophee-abyss",
+          "name": "Trophée Abyss",
+          "kind": "updated",
+          "start": "2026-11-08",
+          "end": null
+        },
+        {
+          "id": "2026-11-11-marcq-en-bar-ul-competition-d-apnee-",
+          "name": "Compétition d'apnée # 10 de Marcq en Baroeul",
+          "kind": "updated",
+          "start": "2026-11-11",
+          "end": null
+        },
+        {
+          "id": "2026-11-14-le-kremlin-bicetre-trophee-camille-muff",
+          "name": "Trophée Camille Muffat",
+          "kind": "updated",
+          "start": "2026-11-14",
+          "end": null
+        },
+        {
+          "id": "2026-11-21-saint-leu-2eme-competition-d-a",
+          "name": "2ème compétition d'apnée de Saint-Leu",
+          "kind": "updated",
+          "start": "2026-11-21",
+          "end": null
+        },
+        {
+          "id": "2026-11-22-elbeuf-challenge-d-apnee-d-",
+          "name": "Challenge d'Apnée d'Elbeuf",
+          "kind": "updated",
+          "start": "2026-11-22",
+          "end": null
+        },
+        {
+          "id": "2026-11-28-epinal-premiere-manche-de-c",
+          "name": "Première Manche de Coupe de France Apnée indoor",
+          "kind": "updated",
+          "start": "2026-11-28",
+          "end": "2026-11-29"
+        },
+        {
+          "id": "2026-11-29-bordeaux-trophee-bord-eau",
+          "name": "Trophée Bord'eau",
+          "kind": "updated",
+          "start": "2026-11-29",
+          "end": null
+        },
+        {
+          "id": "2026-12-05-dunkerque-deuxieme-manche-de-c",
+          "name": "Deuxième Manche de Coupe de France Apnée indoor",
+          "kind": "updated",
+          "start": "2026-12-05",
+          "end": null
+        },
+        {
+          "id": "2027-04-04-la-rochelle-competition-apnee-la",
+          "name": "Compétition apnée La Rochelle",
+          "kind": "source_missing",
+          "start": "2027-04-04",
+          "end": null
+        }
+      ]
+    },
+    {
       "at": "2026-12-05T07:37:30.578Z",
       "changes": [
         {

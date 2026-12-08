@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "dataset_version": "2026-12-05T07:37:30.578Z",
-  "as_of": "2026-12-05",
+  "dataset_version": "2026-12-08T01:55:03.848Z",
+  "as_of": "2026-12-08",
   "disclaimer": "Outil indépendant de la FFESSM et d’AIDA France. Vérifiez dates, lieux et inscriptions auprès des organisateurs. Les coordonnées sont approximatives au niveau communal.",
   "events": [
     {
@@ -81,7 +81,7 @@
       "info_url": "https://www.helloasso.com/associations/comite-departemental-de-l-oise-de-la-federation-francaise-d-etudes-et-de-sports-sous-marins/evenements/2e-open-d-apnee-de-beauvais",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Aquaspace (bassin 25 m, profondeur mini 1,8 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 8X25m.",
       "disciplines": [
         "STA",
@@ -93,10 +93,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "740b3509e2039cfcdfed65419255d1acaf43fb2c7c7ec644a359bcf4ad9e822d",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-01-saint-bel-aura-apnea-contest",
@@ -129,7 +129,7 @@
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : L'ARCHIPEL (bassin 25 m, profondeur mini 1,8 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 8x25m.",
       "disciplines": [
         "STA",
@@ -141,10 +141,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "c18fe68f06f40dcd8aef1701aa2df9990cb07034d7873d2f53ace5b331d0bd21",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-08-cherbourg-en-cotentin-open-d-apnee-de-cher",
@@ -177,7 +177,7 @@
       "info_url": "https://ffessm-normandie.fr/w/apnee",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Piscine de Chantereyne (bassin 25 m, profondeur mini 1,7 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 16 x 25m en relais (équipe de 4).",
       "disciplines": [
         "STA",
@@ -189,10 +189,10 @@
       "source_comment": "Relais ouvert aux juges et bénévoles",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "36cc71a6a588c52f495942cfbe127bcd10aad4902e32e3d4a014a4e368011dfb",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-08-saint-cyr-sur-loire-trophee-abyss",
@@ -225,7 +225,7 @@
       "info_url": "https://abyss-plongee.vpdive.com/",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Watel (bassin 25 m, profondeur mini 0,8 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, Relais. Accueil inclusif déclaré par l’organisateur.",
       "disciplines": [
         "STA",
@@ -236,10 +236,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "a607098dcee36eb7698b2ad40b842d36c5c6019b3d93cb6d61a647d20d720a5c",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-11-marcq-en-bar-ul-competition-d-apnee-",
@@ -272,7 +272,7 @@
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Piscine Municipale de Marcq-en-Baroeul (bassin 25 m, profondeur mini 2 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes.",
       "disciplines": [
         "STA",
@@ -283,10 +283,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "36ae2e35090c8777b771963faaef9c4e8f42d7a70ed083cd98d2700f7d6ff4e1",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-14-le-kremlin-bicetre-trophee-camille-muff",
@@ -319,7 +319,7 @@
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Camille Muffat (bassin 25 m, profondeur mini 1,4 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes. Accueil inclusif déclaré par l’organisateur.",
       "disciplines": [
         "STA",
@@ -330,10 +330,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "5e4e3c846652f7581b8afa4e8982083e8c623986dcdb860abcc18c2d3329a175",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-21-saint-leu-2eme-competition-d-a",
@@ -366,7 +366,7 @@
       "info_url": "https://www.ladilapnee.re/page/3543153-competition",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Philomène Trénoul (bassin 25 m, profondeur mini 2,5 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique sans palmes, 4x25m. Accueil inclusif déclaré par l’organisateur.",
       "disciplines": [
         "STA",
@@ -377,10 +377,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "7c6e58b16fed49044421658ad18f5ac34c70d46179963730b994ac84192e97d4",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-22-elbeuf-challenge-d-apnee-d-",
@@ -413,7 +413,7 @@
       "info_url": "https://ffessm-normandie.fr/",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Piscine de la Cerisaie (bassin 50 m, profondeur mini 1,6 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 8x50m, 4x50m, 2x50m. Accueil inclusif déclaré par l’organisateur.",
       "disciplines": [
         "STA",
@@ -425,10 +425,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "1a7aaa7fc9bb1f992b3365d2ac4263723c5fa098c8d1ea3b9372bd0bb3191b86",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-28-epinal-premiere-manche-de-c",
@@ -461,7 +461,7 @@
       "info_url": "https://google.com/view/epinal-apnee",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Piscine olympique Pger Goujon (bassin 50 m, profondeur mini 2 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 8x50m, 4x50m, 2x50m.",
       "disciplines": [
         "STA",
@@ -473,10 +473,10 @@
       "source_comment": "Notre compétition, étant une première manche de coupe ,se fait sur 2 jours (28-29 novembre 2026)",
       "date_status": "confirmed",
       "date_inference": "source_comment_range",
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "928ab7f4a8b090aadffd6d48b6e45f139deaed2cc24b6fa299b862564db3d8ae",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-11-29-bordeaux-trophee-bord-eau",
@@ -509,7 +509,7 @@
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Grand Parc (bassin 25 m, profondeur mini 2 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes.",
       "disciplines": [
         "STA",
@@ -520,10 +520,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "6590b4d76138e20529985d1a3ea8bb29eaebe370ef199031a10c8e88757463d8",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-12-05-dunkerque-deuxieme-manche-de-c",
@@ -556,7 +556,7 @@
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Paul Asseman (bassin 50 m, profondeur mini 1,8 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 8x50m, 4x50m, 2x50m.",
       "disciplines": [
         "STA",
@@ -568,10 +568,10 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "archived",
       "source_fingerprint": "0f4aac8e7fa4be857abdd7e793c3e798992999c1e91ecb9db67bfe354126c493",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2026-12-12-mulhouse-et-huningue-12eme-coupe-de-noel",
@@ -3171,7 +3171,7 @@
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-08",
       "notes": "Lieu : Lucien Maylin (bassin 50 m, profondeur mini 1,3 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 8x50m, 4x50m, 2x50m.",
       "disciplines": [
         "STA",
@@ -3183,10 +3183,12 @@
       "source_comment": "",
       "date_status": "confirmed",
       "date_inference": null,
-      "availability": "listed",
+      "availability": "missing",
       "source_fingerprint": "97d4d32945c17d289175f39288a774524268c8ec9121b2f25968ad339cc4b2ba",
-      "review_notes": [],
-      "revision": 2
+      "review_notes": [
+        "Événement absent du dernier calendrier source ; dernière information connue conservée."
+      ],
+      "revision": 3
     },
     {
       "id": "2027-04-04-strasbourg-coupe-euro-apnee",
