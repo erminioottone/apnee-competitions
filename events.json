@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "dataset_version": "2026-12-08T01:55:03.848Z",
-  "as_of": "2026-12-08",
+  "dataset_version": "2026-12-10T14:23:15.569Z",
+  "as_of": "2026-12-10",
   "disclaimer": "Outil indépendant de la FFESSM et d’AIDA France. Vérifiez dates, lieux et inscriptions auprès des organisateurs. Les coordonnées sont approximatives au niveau communal.",
   "events": [
     {
@@ -3101,21 +3101,21 @@
       "name": "Compétition Inter-régionale Normandie Bretagne Pays de Loire",
       "start": "2027-04-04",
       "end": null,
-      "city": "Caen",
+      "city": "Bayeux",
       "department": "14",
       "country": "FR",
-      "lat": 49.1813,
-      "lon": -0.3636,
-      "commune_code": "14118",
+      "lat": 49.2763,
+      "lon": -0.7025,
+      "commune_code": "14047",
       "locations": [
         {
-          "city": "Caen",
+          "city": "Bayeux",
           "department": "14",
-          "commune_code": "14118",
-          "lat": 49.1813,
-          "lon": -0.3636,
-          "verified_on": "2026-11-11",
-          "source_url": "https://geo.api.gouv.fr/communes/14118"
+          "commune_code": "14047",
+          "lat": 49.2763,
+          "lon": -0.7025,
+          "verified_on": "2026-12-10",
+          "source_url": "https://geo.api.gouv.fr/communes/14047"
         }
       ],
       "venue": "Piscine du Chemin Vert",
@@ -3123,7 +3123,7 @@
       "info_url": "https://ffessm-normandie.fr/",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-10",
       "notes": "Lieu : Piscine du Chemin Vert (bassin 25 m, profondeur mini 1,8 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, 8x25m.",
       "disciplines": [
         "STA",
@@ -3136,9 +3136,9 @@
       "date_status": "confirmed",
       "date_inference": null,
       "availability": "listed",
-      "source_fingerprint": "b2eec9a8d2a7b2885676ca913fa41f8baa0410a2b14b5439db3146cbeb730dd8",
+      "source_fingerprint": "a3961d88b8863495cf8ee7fdb55cf843fadb04b88d70f085b4ca42b580e7183d",
       "review_notes": [],
-      "revision": 2
+      "revision": 3
     },
     {
       "id": "2027-04-04-la-rochelle-competition-apnee-la",

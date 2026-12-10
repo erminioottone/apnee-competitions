@@ -583,5 +583,14 @@
     "lon": 1.5926,
     "verified_on": "2026-12-02",
     "source_url": "https://geo.api.gouv.fr/communes/62108"
+  },
+  "bayeux:14": {
+    "city": "Bayeux",
+    "department": "14",
+    "commune_code": "14047",
+    "lat": 49.2763,
+    "lon": -0.7025,
+    "verified_on": "2026-12-10",
+    "source_url": "https://geo.api.gouv.fr/communes/14047"
   }
 }

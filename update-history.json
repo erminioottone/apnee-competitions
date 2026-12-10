@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "at": "2026-12-10T14:23:15.569Z",
+      "changes": [
+        {
+          "id": "2027-04-04-caen-competition-inter-re",
+          "name": "Compétition Inter-régionale Normandie Bretagne Pays de Loire",
+          "kind": "updated",
+          "start": "2027-04-04",
+          "end": null
+        }
+      ]
+    },
+    {
       "at": "2026-12-08T01:55:03.848Z",
       "changes": [
         {
