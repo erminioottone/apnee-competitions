@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "at": "2026-12-11T09:11:16.071Z",
+      "changes": [
+        {
+          "id": "2027-02-14-pontaudemer27-15emechampionnatinterdepartement-5b5d5ff1",
+          "name": "15ème Championnat Interdépartemental d'Apnée Eure-Calvados",
+          "kind": "added",
+          "start": "2027-02-14",
+          "end": null
+        }
+      ]
+    },
+    {
       "at": "2026-12-10T14:23:15.569Z",
       "changes": [
         {

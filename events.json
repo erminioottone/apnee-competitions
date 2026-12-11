@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "dataset_version": "2026-12-10T14:23:15.569Z",
-  "as_of": "2026-12-10",
+  "dataset_version": "2026-12-11T09:11:16.071Z",
+  "as_of": "2026-12-11",
   "disclaimer": "Outil indépendant de la FFESSM et d’AIDA France. Vérifiez dates, lieux et inscriptions auprès des organisateurs. Les coordonnées sont approximatives au niveau communal.",
   "events": [
     {
@@ -1719,6 +1719,46 @@
       "source_fingerprint": "032d276486a5e9df2fb32485c0184427fcf9eb5b19324feb9c728ddb82b781e2",
       "review_notes": [],
       "revision": 2
+    },
+    {
+      "id": "2027-02-14-pontaudemer27-15emechampionnatinterdepartement-5b5d5ff1",
+      "source_key": "ffessm:73046e3f87df5b5d5ff1",
+      "federation": "FFESSM",
+      "type": "championnat_departemental",
+      "level": "free",
+      "name": "15ème Championnat Interdépartemental d'Apnée Eure-Calvados",
+      "start": "2027-02-14",
+      "end": null,
+      "city": "Pont-Audemer (27)",
+      "department": "COMITÉ DÉPARTEMENTAL DE L'EURE (27)",
+      "country": "FR",
+      "lat": null,
+      "lon": null,
+      "commune_code": null,
+      "locations": [],
+      "venue": "Piscine des Trois ilets",
+      "organizer": "CODEP27 Apnée",
+      "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
+      "source_id": "ffessm-declarations",
+      "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
+      "verified_on": "2026-12-11",
+      "notes": "Lieu : Piscine des Trois ilets (bassin 25 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, Relais 8x25m par équipe de 3.. Accueil inclusif déclaré par l’organisateur.",
+      "disciplines": [
+        "STA",
+        "DYNB",
+        "DYN",
+        "DNF",
+        "SPRINT"
+      ],
+      "source_comment": "",
+      "date_status": "confirmed",
+      "date_inference": null,
+      "availability": "listed",
+      "source_fingerprint": "9e69aadf088f88b97356bb558ebfb0063e63463996395143eb3ce076acc60089",
+      "review_notes": [
+        "Commune ambiguë ou introuvable : Pont-Audemer (27) (COMITÉ DÉPARTEMENTAL DE L'EURE (27))"
+      ],
+      "revision": 0
     },
     {
       "id": "2027-02-19-noumea-challenge-apnea-2027",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:23:15.569Z",
+  "generated_at": "2026-12-11T09:11:16.071Z",
   "items": [
     {
       "event_id": "2027-01-13-joue-les-tours-defi-37-dnf",
@@ -13,6 +13,13 @@
       "name": "Championnat Régional de Nouvelle-Calédonie",
       "source_id": "ffessm-declarations",
       "message": "Les dates du commentaire ne correspondent pas à la date de début déclarée.",
+      "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing"
+    },
+    {
+      "event_id": "2027-02-14-pontaudemer27-15emechampionnatinterdepartement-5b5d5ff1",
+      "name": "15ème Championnat Interdépartemental d'Apnée Eure-Calvados",
+      "source_id": "ffessm-declarations",
+      "message": "Commune ambiguë ou introuvable : Pont-Audemer (27) (COMITÉ DÉPARTEMENTAL DE L'EURE (27))",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing"
     },
     {
@@ -31,11 +38,6 @@
       "source_id": "cr-idf",
       "message": "Source modifiée : vérifier les annonces non structurées puis acquitter son empreinte dans data/config.json.",
       "source_url": "https://ffessm-idf.fr/liste-des-commissions/apnee/"
-    },
-    {
-      "source_id": "cr-centre",
-      "message": "Échec de vérification : The operation was aborted due to timeout",
-      "source_url": "https://centreffessm.fr/actualites/apnee/apnee-calendrier-des-competitions-2026-2027/"
     },
     {
       "source_id": "cr-centre",
