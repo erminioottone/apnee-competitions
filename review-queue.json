@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:11:16.071Z",
+  "generated_at": "2026-12-12T05:49:20.986Z",
   "items": [
     {
       "event_id": "2027-01-13-joue-les-tours-defi-37-dnf",
@@ -28,6 +28,11 @@
       "source_id": "ffessm-declarations",
       "message": "Événement absent du dernier calendrier source ; dernière information connue conservée.",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing"
+    },
+    {
+      "source_id": "cna-gestion",
+      "message": "Échec de vérification : fetch failed",
+      "source_url": "https://g-competitions-cna.fr/"
     },
     {
       "source_id": "cna-gestion",
