@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:00:31.765Z",
+  "generated_at": "2026-12-16T05:53:49.711Z",
   "items": [
     {
       "event_id": "2027-01-13-joue-les-tours-defi-37-dnf",
@@ -31,11 +31,6 @@
     },
     {
       "source_id": "cna-gestion",
-      "message": "Échec de vérification : fetch failed",
-      "source_url": "https://g-competitions-cna.fr/"
-    },
-    {
-      "source_id": "cna-gestion",
       "message": "Source modifiée : vérifier les annonces non structurées puis acquitter son empreinte dans data/config.json.",
       "source_url": "https://g-competitions-cna.fr/"
     },
@@ -48,11 +43,6 @@
       "source_id": "cr-centre",
       "message": "Source modifiée : vérifier les annonces non structurées puis acquitter son empreinte dans data/config.json.",
       "source_url": "https://centreffessm.fr/actualites/apnee/apnee-calendrier-des-competitions-2026-2027/"
-    },
-    {
-      "source_id": "aida-france",
-      "message": "Échec de vérification : HTTP 503",
-      "source_url": "https://aidafrance.fr/actualites/"
     },
     {
       "event_id": "2027-04-25-trophee-canneson",
