@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "dataset_version": "2026-12-11T09:11:16.071Z",
-  "as_of": "2026-12-11",
+  "dataset_version": "2026-12-18T10:26:20.034Z",
+  "as_of": "2026-12-18",
   "disclaimer": "Outil indépendant de la FFESSM et d’AIDA France. Vérifiez dates, lieux et inscriptions auprès des organisateurs. Les coordonnées sont approximatives au niveau communal.",
   "events": [
     {
@@ -1729,19 +1729,29 @@
       "name": "15ème Championnat Interdépartemental d'Apnée Eure-Calvados",
       "start": "2027-02-14",
       "end": null,
-      "city": "Pont-Audemer (27)",
-      "department": "COMITÉ DÉPARTEMENTAL DE L'EURE (27)",
+      "city": "Pont-Audemer",
+      "department": "27",
       "country": "FR",
-      "lat": null,
-      "lon": null,
-      "commune_code": null,
-      "locations": [],
-      "venue": "Piscine des Trois ilets",
+      "lat": 49.3572,
+      "lon": 0.5169,
+      "commune_code": "27467",
+      "locations": [
+        {
+          "city": "Pont-Audemer",
+          "department": "27",
+          "commune_code": "27467",
+          "lat": 49.3572,
+          "lon": 0.5169,
+          "verified_on": "2026-12-18",
+          "source_url": "https://geo.api.gouv.fr/communes/27467"
+        }
+      ],
+      "venue": "Centre nautique Les 3 Ilets",
       "organizer": "CODEP27 Apnée",
       "info_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
       "source_id": "ffessm-declarations",
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing",
-      "verified_on": "2026-12-11",
+      "verified_on": "2026-12-18",
       "notes": "Lieu : Piscine des Trois ilets (bassin 25 m). Épreuves : Statique, Dynamique bi-palmes, Dynamique monopalme, Dynamique sans palmes, Relais 8x25m par équipe de 3.. Accueil inclusif déclaré par l’organisateur.",
       "disciplines": [
         "STA",
@@ -1755,10 +1765,9 @@
       "date_inference": null,
       "availability": "listed",
       "source_fingerprint": "9e69aadf088f88b97356bb558ebfb0063e63463996395143eb3ce076acc60089",
-      "review_notes": [
-        "Commune ambiguë ou introuvable : Pont-Audemer (27) (COMITÉ DÉPARTEMENTAL DE L'EURE (27))"
-      ],
-      "revision": 0
+      "review_notes": [],
+      "revision": 1,
+      "override_reason": "Commune et établissement vérifiés : code INSEE 27467 (Eure), Centre nautique Les 3 Ilets. https://www.insee.fr/fr/metadonnees/geographie/commune/27467-pont-audemer ; https://www.ville-pont-audemer.fr/vivre-ici/sport/piscine/"
     },
     {
       "id": "2027-02-19-noumea-challenge-apnea-2027",

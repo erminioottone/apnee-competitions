@@ -592,5 +592,14 @@
     "lon": -0.7025,
     "verified_on": "2026-12-10",
     "source_url": "https://geo.api.gouv.fr/communes/14047"
+  },
+  "pontaudemer:27": {
+    "city": "Pont-Audemer",
+    "department": "27",
+    "commune_code": "27467",
+    "lat": 49.3572,
+    "lon": 0.5169,
+    "verified_on": "2026-12-18",
+    "source_url": "https://geo.api.gouv.fr/communes/27467"
   }
 }

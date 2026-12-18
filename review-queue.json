@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:13:15.314Z",
+  "generated_at": "2026-12-18T10:26:20.034Z",
   "items": [
     {
       "event_id": "2027-01-13-joue-les-tours-defi-37-dnf",
@@ -16,13 +16,6 @@
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing"
     },
     {
-      "event_id": "2027-02-14-pontaudemer27-15emechampionnatinterdepartement-5b5d5ff1",
-      "name": "15ème Championnat Interdépartemental d'Apnée Eure-Calvados",
-      "source_id": "ffessm-declarations",
-      "message": "Commune ambiguë ou introuvable : Pont-Audemer (27) (COMITÉ DÉPARTEMENTAL DE L'EURE (27))",
-      "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing"
-    },
-    {
       "event_id": "2027-04-04-la-rochelle-competition-apnee-la",
       "name": "Compétition apnée La Rochelle",
       "source_id": "ffessm-declarations",
@@ -30,9 +23,9 @@
       "source_url": "https://docs.google.com/spreadsheets/d/11O77uwZXXG3LFnSzM2BgtK-T0_j5NZCqz32tx2voKFI/edit?usp=sharing"
     },
     {
-      "source_id": "cna-gestion",
-      "message": "Échec de vérification : fetch failed",
-      "source_url": "https://g-competitions-cna.fr/"
+      "source_id": "ffessm-national",
+      "message": "Source modifiée : vérifier les annonces non structurées puis acquitter son empreinte dans data/config.json.",
+      "source_url": "https://apnee.ffessm.fr/calendrier-saison-sportive"
     },
     {
       "source_id": "cna-gestion",
