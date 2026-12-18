@@ -281,13 +281,15 @@ export async function importDeclarations(
       e.date_inference = prior.date_inference;
       e.date_sources = prior.date_sources;
     }
-    if (r.city) {
-      const towns = r.city.split(/\s+et\s+/i);
+    const lookupCity = override?.fields?.city ?? r.city;
+    const lookupDepartment = override?.fields?.department ?? r.department;
+    if (lookupCity) {
+      const towns = lookupCity.split(/\s+et\s+/i);
       for (const town of towns)
         try {
           const loc = await locate(
             town,
-            r.department,
+            lookupDepartment,
             config,
             cache,
             fetcher,

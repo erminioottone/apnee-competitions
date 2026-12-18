@@ -102,6 +102,18 @@
           "Date à confirmer : la déclaration nationale indique le 13 janvier 2027, tandis que l’affiche officielle du Comité Centre indique le 14 janvier 2027. Calendrier régional : https://centreffessm.fr/wp-content/uploads/2026/10/APN-Calendrier-competition-2026-2027.pdf"
         ]
       }
+    },
+    "2027-02-14-pontaudemer27-15emechampionnatinterdepartement-5b5d5ff1": {
+      "reason": "Commune et établissement vérifiés : code INSEE 27467 (Eure), Centre nautique Les 3 Ilets. https://www.insee.fr/fr/metadonnees/geographie/commune/27467-pont-audemer ; https://www.ville-pont-audemer.fr/vivre-ici/sport/piscine/",
+      "when": {
+        "city": "Pont-Audemer (27)",
+        "department": "COMITÉ DÉPARTEMENTAL DE L'EURE (27)"
+      },
+      "fields": {
+        "city": "Pont-Audemer",
+        "department": "27",
+        "venue": "Centre nautique Les 3 Ilets"
+      }
     }
   },
   "city_aliases": {

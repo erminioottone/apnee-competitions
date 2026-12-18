@@ -8,6 +8,7 @@ on:
       - "lib/**"
       - "data/config.json"
       - "data/manual-events.json"
+      - "data/locations.json"
       - ".github/workflows/monitor.yml"
   schedule:
     # Every six hours, away from the busiest minute. Scheduled runs are best-effort.

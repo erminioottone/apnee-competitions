@@ -214,3 +214,54 @@ test("Import is repeatable; end dates update; source failure preserves records",
     await rm(dir, { recursive: true, force: true });
   }
 });
+
+test("Verified Pont-Audemer override fixes the lookup before geocoding", async () => {
+  const config = JSON.parse(await readFile(new URL("../data/config.json", import.meta.url), "utf8"));
+  const events = JSON.parse(await readFile(new URL("../events.json", import.meta.url), "utf8")).events;
+  const prior = events.find((e) => e.id.startsWith("2027-02-14-pontaudemer27-"));
+  const row = { ...prior, city: "Pont-Audemer (27)", department: "COMITÉ DÉPARTEMENTAL DE L'EURE (27)", key: prior.source_key, comment: prior.source_comment };
+  const lookup = [];
+  const fetcher = async (url) => {
+    lookup.push(new URL(url).searchParams.get("nom"));
+    return new Response(JSON.stringify([{ nom: "Pont-Audemer", code: "27467", codeDepartement: "27", mairie: { coordinates: [0.5169, 49.3572] } }]));
+  };
+  const { events: [result] } = await importDeclarations([row], [prior], config, {}, fetcher, "2026-12-18T12:00:00Z");
+  assert.deepEqual(lookup, ["Pont-Audemer"]);
+  assert.deepEqual([result.city, result.department, result.commune_code, result.venue], ["Pont-Audemer", "27", "27467", "Centre nautique Les 3 Ilets"]);
+  assert.deepEqual([result.id, result.start, result.end, result.organizer], [prior.id, prior.start, prior.end, prior.organizer]);
+  assert.equal(result.locations[0].commune_code, "27467");
+  assert.deepEqual(result.review_notes, []);
+});
+
+test("Health distinguishes recent-source failures from sustained ones", async () => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), "apnee-health-aging-"));
+  const file = path.join(dir, "status.json");
+  const command = new URL("../scripts/check-health.mjs", import.meta.url);
+  const recent = new Date(Date.now() - 6 * 3600000).toISOString();
+  const old = new Date(Date.now() - 49 * 3600000).toISOString();
+  const status = { last_run: new Date().toISOString(), sources: { cna: { status: 0, error: "timeout", last_success: recent } } };
+  const run = async () => {
+    await writeFile(file, JSON.stringify(status));
+    return spawnSync(process.execPath, [command.pathname, file], { encoding: "utf8" });
+  };
+  try {
+    let result = await run();
+    assert.equal(result.status, 0);
+    assert.match(result.stdout, /::warning::Échec temporaire.*cna/);
+    status.sources.cna.last_success = old;
+    result = await run();
+    assert.equal(result.status, 1);
+    assert.match(result.stdout, /::error::.*48 heures.*cna/);
+    status.sources.cna.last_success = recent;
+    status.import = { error: "invalid declarations" };
+    result = await run();
+    assert.equal(result.status, 1);
+    assert.match(result.stdout, /::error::Import suspendu/);
+    status.import = {};
+    status.sources.cna = { status: 200, last_success: recent };
+    status.last_run = old;
+    result = await run();
+    assert.equal(result.status, 1);
+    assert.match(result.stdout, /::error::La dernière vérification/);
+  } finally { await rm(dir, { recursive: true, force: true }); }
+});
