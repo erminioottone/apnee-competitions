@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:12:44.181Z",
+  "generated_at": "2026-12-20T04:53:04.237Z",
   "items": [
     {
       "event_id": "2027-01-13-joue-les-tours-defi-37-dnf",
@@ -26,6 +26,11 @@
       "source_id": "ffessm-national",
       "message": "Source modifiée : vérifier les annonces non structurées puis acquitter son empreinte dans data/config.json.",
       "source_url": "https://apnee.ffessm.fr/calendrier-saison-sportive"
+    },
+    {
+      "source_id": "cna-gestion",
+      "message": "Échec de vérification : fetch failed",
+      "source_url": "https://g-competitions-cna.fr/"
     },
     {
       "source_id": "cna-gestion",
