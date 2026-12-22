@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "dataset_version": "2026-12-22T13:53:58.048Z",
+  "dataset_version": "2026-12-22T22:59:28.677Z",
   "as_of": "2026-12-22",
   "disclaimer": "Outil indépendant de la FFESSM et d’AIDA France. Vérifiez dates, lieux et inscriptions auprès des organisateurs. Les coordonnées sont approximatives au niveau communal.",
   "events": [
@@ -1098,7 +1098,7 @@
       "availability": "listed",
       "source_fingerprint": "3b0b17f15abc65936f05ad494b22103d166ebdc5cfff47d0c8cc8c0c3d8f3457",
       "review_notes": [],
-      "revision": 4,
+      "revision": 5,
       "date_sources": [
         {
           "end": "2027-01-24",
@@ -1108,7 +1108,7 @@
         },
         {
           "end": "2027-01-24",
-          "evidence": "Samedi 23 et dimanche 24 janvier 2027 – Troisième manche de Coupe de France à Massy en Île-de-France !",
+          "evidence": "Samedi 23 et dimanche 24 janvier 2027 – Troisième manche de Coupe de France à Massy en Île-de-France ! Vous pouvez dès maintenant vous inscrire ! https://g-competitions-cna.fr",
           "source_id": "cr-idf",
           "source_url": "https://ffessm-idf.fr/liste-des-commissions/apnee/"
         }
