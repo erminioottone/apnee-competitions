@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "at": "2026-12-22T13:53:58.048Z",
+      "changes": [
+        {
+          "id": "2027-01-23-massy-troisieme-manche-de-",
+          "name": "Troisième Manche de Coupe de France Apnée indoor",
+          "kind": "updated",
+          "start": "2027-01-23",
+          "end": "2027-01-24"
+        }
+      ]
+    },
+    {
       "at": "2026-12-18T10:26:20.034Z",
       "changes": [
         {
