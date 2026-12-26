@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "at": "2026-12-26T21:44:17.722Z",
+      "changes": [
+        {
+          "id": "2027-01-24-montceau-les-mines-bfc-competition-regi",
+          "name": "BFC COMPETITION REGIONALE MONTCEAU",
+          "kind": "updated",
+          "start": "2027-01-24",
+          "end": null
+        }
+      ]
+    },
+    {
       "at": "2026-12-22T22:59:28.677Z",
       "changes": [
         {
